@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>比划猜猜猜 用户协议</title>
+<style>
+    * { box-sizing: border-box; }
+    body {
+        margin: 0;
+        padding: 24px 12px;
+        background: #eef2f7;
+        font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+        color: #333333;
+        line-height: 1.8;
+    }
+    .page-wrapper { max-width: 900px; margin: 0 auto; }
+    .page {
+        background: #ffffff;
+        border-radius: 8px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+    }
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 14px 32px;
+        background: linear-gradient(90deg, #1890ff 0%, #40a9ff 100%);
+        color: #ffffff;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+    .header .left { font-weight: 700; }
+    .header .right { opacity: 0.92; }
+    .content { padding: 36px 44px 44px; }
+    h1 {
+        font-family: "SimHei", "Microsoft YaHei", sans-serif;
+        font-size: 26px;
+        text-align: center;
+        margin: 0 0 22px;
+        color: #1f2d3d;
+        letter-spacing: 1px;
+    }
+    .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        justify-content: center;
+        font-size: 13px;
+        color: #6b7683;
+        margin-bottom: 22px;
+        padding-bottom: 18px;
+        border-bottom: 1px dashed #dfe4ea;
+    }
+    .abstract {
+        background: linear-gradient(90deg, #f3f8ff 0%, #fbfdff 100%);
+        border-left: 4px solid #1890ff;
+        padding: 16px 18px;
+        font-style: italic;
+        font-size: 14px;
+        color: #4a5560;
+        border-radius: 0 6px 6px 0;
+        margin-bottom: 30px;
+    }
+    h2 {
+        font-family: "SimHei", "Microsoft YaHei", sans-serif;
+        font-size: 20px;
+        color: #1f2d3d;
+        margin: 34px 0 16px;
+        padding: 4px 0 10px 14px;
+        border-bottom: 2px solid #1890ff;
+        border-left: 5px solid #1890ff;
+        line-height: 1.4;
+    }
+    h3 {
+        font-size: 16px;
+        color: #2b3a4a;
+        margin: 22px 0 10px;
+        padding-left: 10px;
+        border-left: 3px solid #91caff;
+    }
+    p {
+        font-family: "SimSun", "Songti SC", serif;
+        font-size: 16px;
+        text-indent: 2em;
+        margin: 10px 0;
+        color: #333333;
+    }
+    strong { color: #c0392b; font-weight: 700; }
+    ul, ol { padding-left: 32px; margin: 12px 0; }
+    ul li, ol li {
+        font-family: "SimSun", "Songti SC", serif;
+        font-size: 16px;
+        margin: 6px 0;
+        line-height: 1.8;
+    }
+    ul li::marker { color: #1890ff; }
+    ol li::marker { color: #1890ff; font-weight: 700; }
+    blockquote {
+        margin: 14px 0;
+        padding: 10px 16px;
+        background: #f6f8fa;
+        border-left: 3px solid #b0bec5;
+        color: #55606c;
+        font-size: 14px;
+    }
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        margin: 18px 0 22px;
+        border-radius: 6px;
+        box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+        min-width: 620px;
+    }
+    thead th {
+        background: #1f2d3d;
+        color: #ffffff;
+        font-weight: 700;
+        padding: 11px 12px;
+        text-align: left;
+        border: 1px solid #1f2d3d;
+        white-space: nowrap;
+    }
+    tbody td {
+        padding: 10px 12px;
+        border: 1px solid #e3e8ee;
+        vertical-align: top;
+        color: #414d5a;
+    }
+    tbody tr:nth-child(even) { background: #f7fafd; }
+    tbody tr:hover { background: #e8f3ff; }
+    .chart-placeholder {
+        margin: 20px 0;
+        padding: 26px 18px;
+        border: 2px dashed #b6c2cf;
+        background: linear-gradient(180deg, #fafbfc 0%, #eef1f5 100%);
+        border-radius: 8px;
+        text-align: center;
+        color: #5b6672;
+    }
+    .chart-placeholder .icon { font-size: 26px; margin-bottom: 8px; }
+    .chart-placeholder .label { font-size: 14px; line-height: 1.7; }
+    .footer {
+        padding: 14px 32px;
+        text-align: center;
+        font-size: 12px;
+        color: #8a949e;
+        background: #f7f9fb;
+        border-top: 1px solid #e8edf2;
+    }
+    @media (max-width: 768px) {
+        body { padding: 10px 6px; }
+        .content { padding: 22px 18px 28px; }
+        h1 { font-size: 21px; }
+        h2 { font-size: 17px; }
+        p, ul li, ol li { font-size: 15px; }
+        .header { padding: 12px 16px; font-size: 12px; }
+        .meta { flex-direction: column; gap: 6px; align-items: center; }
+    }
+    @media print {
+        body { background: #ffffff; padding: 0; }
+        .page { box-shadow: none; border-radius: 0; }
+        .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        thead th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        h2 { page-break-after: avoid; }
+        table { page-break-inside: avoid; }
+    }
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+  <div class="page">
+    <div class="header">
+      <span class="left">比划猜猜猜 用户协议</span>
+      <span class="right">闲溪堂（闭泽坚）</span>
+    </div>
+
+    <div class="content">
+      <h1>比划猜猜猜 用户协议</h1>
+
+      <div class="meta">
+        <span><strong>开发者</strong>：闲溪堂（个人开发者）</span>
+        <span><strong>生效日期</strong>：2026年11月30日</span>
+        <span><strong>应用包名</strong>：com.xianxintang.bihuaccc</span>
+      </div>
+
+      <div class="abstract">
+        摘要：本协议约定您与闲溪堂之间就《比划猜猜猜》的下载、安装与使用所享有的权利与义务，内容涵盖服务说明、使用许可与限制、行为规范、用户内容权属、知识产权、免责与责任限制、协议变更与终止、未成年人保护及争议解决。本应用为免费单机休闲互动工具，不提供联网服务与付费项目。
+      </div>
+
+      <h2>导言</h2>
+      <p>欢迎您使用《比划猜猜猜》！本《比划猜猜猜用户协议》（以下简称"本协议"）是您与闲溪堂（以下称"我们"或"开发者"）之间就下载、安装、使用本应用及相关服务所订立的具有法律约束力的协议。</p>
+      <p><strong>请您在开始使用本应用前，认真阅读并充分理解本协议的全部内容，特别是以加粗形式标示的免除或限制责任的条款、争议解决和法律适用条款。如您未满 18 周岁，请在监护人的陪同下阅读本协议，并在取得监护人同意后使用本应用。</strong></p>
+      <p>您通过点击"同意"、实际下载安装或以任何方式使用本应用，即表示您已阅读、理解并同意接受本协议的全部约定。如您不同意本协议的任何内容，请立即停止下载、安装或使用本应用。</p>
+      <p>本协议与《比划猜猜猜隐私政策》共同构成您使用本应用的完整约定；隐私政策为本协议不可分割的组成部分，与本协议具有同等效力。</p>
+
+      <h2>一、定义与协议范围</h2>
+
+      <h3>1.1 定义</h3>
+      <ul>
+        <li><strong>本应用</strong>：指由闲溪堂开发并发布的移动应用程序《比划猜猜猜》（包名 com.xianxintang.bihuaccc），包括其客户端程序、相关文档及后续版本更新。</li>
+        <li><strong>本服务</strong>：指我们通过本应用向您提供的全部功能与体验，包括比划猜词互动、成绩记录、互动过程录制等。</li>
+        <li><strong>用户</strong>：指下载、安装、使用本应用的自然人，以下称"您"。</li>
+        <li><strong>用户内容</strong>：指您在使用本应用过程中自行产生的数据与文件，包括但不限于互动过程录像、录音、得分记录、自定义设置。</li>
+      </ul>
+
+      <h3>1.2 协议范围</h3>
+      <p>本协议适用于您通过华为应用市场（AppGallery）及其他合法渠道获取、安装、使用本应用的全部行为。您通过非官方渠道获取的安装包可能存在安全风险，我们不对该等版本承担任何责任。</p>
+
+      <h2>二、服务内容</h2>
+
+      <h3>2.1 功能说明</h3>
+      <p>本应用是一款纯本地运行的休闲派对互动工具，主要功能如下：</p>
+      <ul>
+        <li><strong>比划猜词玩法</strong>：由一名玩家比划题目提示，其他玩家进行口头猜测，系统判定并记录得分；</li>
+        <li><strong>摄像头预览</strong>：在获得授权后开启前置/后置摄像头实时预览，供比划者查看自身动作；</li>
+        <li><strong>互动过程录制</strong>：在获得授权后录制互动过程过程的画面与现场声音，生成回放文件，用于赛后回顾；</li>
+        <li><strong>触觉反馈</strong>：答题判定与倒计时结束时通过设备振动给出提示；</li>
+        <li><strong>本地记录管理</strong>：保存历史得分、难度设置、回放文件，并支持用户自行删除。</li>
+      </ul>
+
+      <h3>2.2 服务形态</h3>
+      <ol>
+        <li>本应用为<strong>单机应用，不提供联网服务、不设账号体系、不含付费项目与广告</strong>，全部功能在您的设备本地运行。</li>
+        <li>本应用不提供在线匹配、社交聊天、用户发布内容、排行榜云端同步等功能，不同设备之间的数据互不影响、互不联通。</li>
+        <li>我们保留根据业务需要新增、调整、优化功能的权利，功能调整后以应用内实际呈现为准。</li>
+      </ol>
+
+      <h3>2.3 使用环境</h3>
+      <p>您应使用符合系统要求的设备与操作系统版本使用本应用。因您的设备硬件（如摄像头、麦克风、马达）故障、系统权限关闭、存储空间不足造成的功能不可用，我们将协助排查，但不承担由此产生的责任。</p>
+
+      <div class="chart-placeholder">
+        <div class="icon">🧩</div>
+        <div class="label">[此处插入：使用流程与权责边界示意图 —— 用户设备（比划/猜词/录制）→ 本地沙箱存储 → 用户自行决定分享与否；开发者不介入任何数据环节]</div>
+      </div>
+
+      <h2>三、使用许可与限制</h2>
+
+      <h3>3.1 许可授予</h3>
+      <p>在您遵守本协议的前提下，我们授予您一项<strong>个人的、非独占的、不可转让、不可再许可、可撤回的有限许可</strong>，允许您在自有设备上安装并使用本应用，用于非商业性的个人娱乐目的。</p>
+
+      <h3>3.2 使用限制</h3>
+      <p>您承诺不得实施下列行为，否则我们有权立即终止许可并保留追究法律责任的权利：</p>
+      <ol>
+        <li>对本应用进行反向工程、反汇编、反编译，或试图获取源代码、算法与核心逻辑；</li>
+        <li>复制、修改、翻译、演绎本应用，或制作衍生作品、二次发行、租赁、出借、销售本应用；</li>
+        <li>移除、遮蔽或篡改本应用中的版权声明、商标标识、权利管理信息；</li>
+        <li>利用本应用从事任何违法违规活动，或传播违反公序良俗的内容；</li>
+        <li>通过技术手段绕过本应用的权限校验、篡改本地数据以获取不当利益（如伪造成绩）；</li>
+        <li>使用外挂、脚本、自动化工具批量操作本应用，或对应用进行压力测试、恶意攻击。</li>
+      </ol>
+
+      <h2>四、用户行为规范</h2>
+
+      <h3>4.1 合法合规使用</h3>
+      <p>您应遵守《中华人民共和国网络安全法》《中华人民共和国个人信息保护法》《中华人民共和国治安管理处罚法》等法律法规，不得利用本应用制作、复制、发布、传播含有下列内容的信息：</p>
+      <ol>
+        <li>反对宪法所确定的基本原则的；</li>
+        <li>危害国家安全、泄露国家秘密、颠覆国家政权、破坏国家统一的；</li>
+        <li>损害国家荣誉和利益、煽动民族仇恨与民族歧视、破坏民族团结的；</li>
+        <li>破坏国家宗教政策、宣扬邪教和封建迷信的；</li>
+        <li>散布谣言、扰乱社会秩序、破坏社会稳定的；</li>
+        <li>散布淫秽、色情、赌博、暴力、凶杀、恐怖或者教唆犯罪的；</li>
+        <li>侮辱、诽谤他人，侵害他人名誉权、肖像权、隐私权、知识产权等合法权益的；</li>
+        <li>含有法律、行政法规禁止的其他内容的。</li>
+      </ol>
+
+      <h3>4.2 拍摄与录音的特别提示</h3>
+      <p>因本应用提供摄像头预览与互动录制功能，请您特别注意：</p>
+      <ol>
+        <li><strong>您必须在拍摄、录音前取得被拍摄者、被录音者的知情与同意</strong>，尤其是未成年人、非参与互动的人员；</li>
+        <li>不得在更衣室、卫生间、酒店客房等私密场所使用本应用的拍摄功能，不得偷拍、偷录他人；</li>
+        <li>不得将录制的回放文件用于丑化、侮辱、诽谤他人，或用于商业用途；</li>
+        <li>您对录制的全部内容及其后续使用、传播行为独立承担法律责任；因您的拍摄、录制、传播行为引发的肖像权、隐私权、名誉权纠纷，由您自行解决并承担责任，与开发者无关。</li>
+      </ol>
+
+      <h3>4.3 互动过程中的安全提示</h3>
+      <p>比划猜词玩法涉及肢体动作，请您在互动时注意：</p>
+      <ul>
+        <li>选择开阔、无障碍物、地面平整的场地进行互动；</li>
+        <li>避免做出大幅度跳跃、急转、攀爬等易致伤动作；</li>
+        <li>老年人、孕妇、患有心脑血管疾病或肢体功能障碍的人员应谨慎参与或避免参与剧烈动作；</li>
+        <li>不得以危险动作进行比划，不得强迫他人完成其不愿意或无法完成的动作；</li>
+        <li><strong>因您自身动作不当、场地不当或他人行为导致的人身伤害与财产损失，由您自行承担，我们不承担赔偿责任。</strong></li>
+      </ul>
+
+      <h2>五、用户内容与知识产权</h2>
+
+      <h3>5.1 用户内容归属</h3>
+      <ol>
+        <li>您通过本应用录制生成的视频、音频文件及互动记录（"用户内容"）<strong>归您所有</strong>，我们不主张任何权利，也不会访问、收集或使用这些内容。</li>
+        <li>用户内容仅保存在您的设备本地，其保管、备份、删除由您自行负责。因设备丢失、系统故障、误删操作、卸载应用导致的内容灭失，我们不承担责任。</li>
+        <li>您应确保用户内容不侵犯任何第三方的合法权益。因用户内容引发争议的，由您自行处理并承担全部责任。</li>
+      </ol>
+
+      <h3>5.2 应用知识产权</h3>
+      <ol>
+        <li>本应用的软件著作权、商标权、专利权、商业秘密及其中包含的全部文字、图形、界面设计、题目内容、音效素材、代码逻辑等，均归闲溪堂或相应权利人所有，受《中华人民共和国著作权法》《中华人民共和国商标法》等法律法规保护。</li>
+        <li>未经我们书面许可，任何人不得以任何方式使用上述知识产权，包括但不限于复制、传播、改编、商业性使用。</li>
+        <li>本协议未明示授予您的权利，均予以保留。</li>
+      </ol>
+
+      <h2>六、免责声明与责任限制</h2>
+
+      <h3>6.1 服务"按现状"提供</h3>
+      <ol>
+        <li><strong>本应用按"现状"和"现有"基础提供，我们不对服务的连续性、无差错性、特定适用性作出任何明示或默示的保证。</strong></li>
+        <li>我们不对因下列原因导致的服务中断、数据丢失或功能异常承担责任：您设备故障、系统升级、存储空间不足、权限被关闭；您使用非官方渠道获取的安装包，或对设备进行刷机、越狱、Root 等非常规操作；不可抗力（如自然灾害、电力中断、设备损毁）或第三方原因。</li>
+      </ol>
+
+      <h3>6.2 责任限制</h3>
+      <p>责任划分的基本边界如下表所示，便于您直观理解各方义务范围：</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>事项</th>
+              <th>由谁负责</th>
+              <th>说明</th>
+              <th>开发者的责任边界</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>设备与硬件</td>
+              <td>用户</td>
+              <td>摄像头、麦克风、马达、存储空间的可用性与状态</td>
+              <td>仅协助排查，不承担硬件故障导致的损失</td>
+            </tr>
+            <tr>
+              <td>用户内容</td>
+              <td>用户</td>
+              <td>回放文件的保管、备份、删除及对外分享</td>
+              <td>不访问、不收集，不承担内容灭失责任</td>
+            </tr>
+            <tr>
+              <td>拍摄与传播合规</td>
+              <td>用户</td>
+              <td>取得被拍摄者同意、避免侵权与违规传播</td>
+              <td>不介入，相关纠纷由用户自行处理</td>
+            </tr>
+            <tr>
+              <td>互动人身安全</td>
+              <td>用户</td>
+              <td>场地选择、动作幅度、参与者身体状况评估</td>
+              <td>不承担因危险动作导致的人身与财产损失</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p><strong>在法律允许的最大范围内，对于您因使用或无法使用本应用而产生的任何间接损失、附带损失、惩罚性损失、利润损失、数据损失，我们不承担赔偿责任。</strong>若因我们的过错导致您遭受直接损失，我们对您的赔偿责任总额不超过您为获取本应用实际支付的费用（本应用免费提供，故该金额为零）。本条不排除或限制依法不能排除或限制的责任，包括因故意或重大过失造成的人身损害赔偿责任。</p>
+
+      <h3>6.3 内容准确性</h3>
+      <p>题库题目与判定规则由我们自行设计，仅供娱乐。互动结果、得分记录不具备任何证明效力，不作为任何评价、竞技排名或商业决策的依据。</p>
+
+      <h2>七、协议的变更、中止与终止</h2>
+
+      <h3>7.1 协议变更</h3>
+      <ol>
+        <li>我们可能根据法律法规变化、业务调整或产品功能更新修订本协议。修订后的协议将在应用内以公告或版本更新说明的方式公布。</li>
+        <li>对于涉及您重大权益的变更（如责任限制、争议解决方式的调整），我们将以弹窗等显著方式提示您，并重新取得您的同意。</li>
+        <li>变更公布后，您继续使用本应用即视为接受修订后的协议；如您不接受，应停止使用并卸载本应用。</li>
+      </ol>
+
+      <h3>7.2 服务中止或终止</h3>
+      <ol>
+        <li>您可随时通过卸载本应用终止本协议，无需通知我们。</li>
+        <li>若您严重违反本协议（尤其是第四条约定的行为规范），我们有权在无需事先通知的情况下限制、中止或终止向您提供本应用许可，并保留追究法律责任的权利。</li>
+        <li>我们因业务调整决定停止运营本应用的，将提前通过应用内公告等合理方式通知您，您可在此之前导出或备份本机数据。</li>
+      </ol>
+
+      <h3>7.3 条款存续</h3>
+      <p>本协议终止后，关于知识产权、免责声明与责任限制、争议解决等条款仍然有效。</p>
+
+      <h2>八、未成年人特别条款</h2>
+      <ol>
+        <li>若您为未满 18 周岁的未成年人，应在监护人陪同下阅读本协议，并在取得监护人同意后使用本应用；未满 14 周岁的儿童，须由监护人同意并监督使用。</li>
+        <li>监护人应合理引导未成年人使用本应用，关注其拍摄、录制行为，避免录制、传播涉及他人隐私的内容，并控制单次使用时长，避免过度用眼与运动疲劳。</li>
+        <li>本应用不含付费项目、不含广告、不含社交功能，不存在未成年人非理性消费与陌生人社交风险。</li>
+      </ol>
+
+      <h2>九、法律适用与争议解决</h2>
+      <ol>
+        <li>本协议的订立、效力、解释、履行及争议解决，均适用中华人民共和国大陆地区法律（为本协议之目的，不包括香港特别行政区、澳门特别行政区和台湾地区法律）。</li>
+        <li>因本协议或本应用引起的或与之相关的任何争议，双方应首先友好协商解决；协商不成的，<strong>任何一方均可向被告住所地有管辖权的人民法院提起诉讼</strong>。</li>
+        <li>在争议解决期间，本协议中不涉及争议的条款仍应继续履行。</li>
+      </ol>
+
+      <h2>十、其他</h2>
+      <ul>
+        <li><strong>可分割性</strong>：本协议任何条款被认定无效或不可执行的，该条款将在最小必要范围内被调整或删除，其余条款继续有效。</li>
+        <li><strong>完整协议</strong>：本协议与《比划猜猜猜隐私政策》构成双方就本应用达成的完整约定，取代此前就同一事项的口头或书面沟通。</li>
+        <li><strong>权利保留</strong>：我们未行使或延迟行使本协议项下的任何权利，不构成对该权利的放弃。</li>
+        <li><strong>通知方式</strong>：我们可通过应用内公告、版本更新说明、您预留的联系邮箱等方式向您送达通知，该等通知自发出之日起视为送达。</li>
+      </ul>
+
+      <h3>10.1 联系方式</h3>
+      <p>如您对本协议有任何疑问、意见或投诉，请联系我们：</p>
+      <ul>
+        <li><strong>开发者</strong>：闲溪堂</li>
+        <li><strong>联系人</strong>：闭泽坚</li>
+        <li><strong>电子邮箱</strong>：qq345243@gmail.com</li>
+        <li><strong>响应时限</strong>：15 个工作日内予以答复</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      比划猜猜猜 用户协议 · 闲溪堂 · 2026年11月30日生效 · 第1页，共1页
+    </div>
+  </div>
+</div>
+</body>
+</html>
